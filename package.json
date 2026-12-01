@@ -1,0 +1,17 @@
+{
+  "name": "recruit-desk",
+  "version": "1.0.0",
+  "description": "글로벌 유저 인터뷰 리크루팅·스케줄링 웹 서비스 (웹프로그래밍 1인 프로젝트)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
