@@ -2,7 +2,7 @@
 
 글로벌 유저 인터뷰 리크루팅·스케줄링 웹 서비스 (웹프로그래밍 1인 프로젝트)
 
-- 배포 주소: https://아이디.github.io/recruit-desk/
+- 배포 주소: https://ivryxx.github.io/recruit-desk/
 
 ## 주요 기능
 | 기능 | 상태 |
